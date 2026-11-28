@@ -18,7 +18,7 @@ class Solution {
         int sptr = 0;
         int eptr = 0;
         int max = 0;
-        int window = 0;
+        int window = 0; // window is number of concurrent meets, start hui count badhao, meeting khatam hui to count kam karo
 
         while(sptr < starts.length && eptr < ends.length) {
             if(starts[sptr] < ends[eptr]) {
